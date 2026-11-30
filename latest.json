@@ -1,6 +1,6 @@
 {
-  "version": "2.0.6",
-  "apk": "apk/homelauncher-2.0.6.apk",
-  "sha256": "c6c51621a871a8a1f4d3d931b6502467ab7094e2c873a0248b08f3499bc9b3a6",
-  "notes": "앱 화면의 자주 쓰는 앱 아래에 최근 사용 앱 한 줄 추가"
+  "version": "2.0.7",
+  "apk": "apk/homelauncher-2.0.7.apk",
+  "sha256": "a6fbe349b679232265df1798594aafc4cb901d40cb429082f3cd1a7170476e3d",
+  "notes": "펼친 화면에서 홈 버튼을 누르면 맨 앞 쪽(위젯 쪽 + 첫 앱 쪽)으로 이동 / 접었다 펼 때 보던 쪽 유지"
 }
