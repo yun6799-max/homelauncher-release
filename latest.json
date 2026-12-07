@@ -1,6 +1,6 @@
 {
-  "version": "2.0.7",
-  "apk": "apk/homelauncher-2.0.7.apk",
-  "sha256": "a6fbe349b679232265df1798594aafc4cb901d40cb429082f3cd1a7170476e3d",
-  "notes": "펼친 화면에서 홈 버튼을 누르면 맨 앞 쪽(위젯 쪽 + 첫 앱 쪽)으로 이동 / 접었다 펼 때 보던 쪽 유지"
+  "version": "2.0.8",
+  "apk": "apk/homelauncher-2.0.8.apk",
+  "sha256": "5217f537f86cb62ea4a3d0189e5132f7aac69570f410e6b738ec32dbf18d20d3",
+  "notes": "앱 검색을 느슨하게: 띄어쓰기·대소문자 무시, 초성(ㅋㅌ), 줄임(카톡), 한영 자판 잘못 친 것, 한글로 친 영문 이름(캐나다 → Air Canada) / 잘 맞는 순서로 표시"
 }
