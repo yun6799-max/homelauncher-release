@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
-  "apk": "apk/homelauncher-2.1.1.apk",
-  "sha256": "c68864996a20eb24dcdc2ce07eb2766834263cf9c98e416b70e14947936cb9b9",
-  "notes": "그룹 안에서 앱을 끌다가 밖에서 놓으면 그 뒤로 홈의 길게 누르기(설정 메뉴 포함)가 전부 막히던 문제 수정"
+  "version": "2.1.2",
+  "apk": "apk/homelauncher-2.1.2.apk",
+  "sha256": "daed6dcbfdfcb4cc61debe580338dc44e2e2a7d5fe1f3a26da64b7c8b5783fde",
+  "notes": "그룹 안의 앱을 창 밖으로 끌어 홈 칸에 놓기가 안 되던 문제 수정(손을 뗀 자리의 칸을 직접 찾아서 놓음)"
 }
